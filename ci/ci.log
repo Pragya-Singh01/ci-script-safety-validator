@@ -1,0 +1,8 @@
+CI: Starting script validation
+CI: Checking scripts/*.sh
+CI: Starting script validation
+CI: Starting script validation
+CI: Checking scripts/hello.sh
+CI: Starting script validation
+CI: Checking scripts/hello.sh
+CI: Script validation PASSED
